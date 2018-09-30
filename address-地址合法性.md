@@ -45,4 +45,7 @@ test('0xD1220A0cf47c7B9Be7A2E6BA89F429762e7b9aDb')
 1. 检查address长度是否为40个字符（不包含0x）
 1. 默认将地址转为小写，避免对地址进行checksum
 
+#### reference
+* [[https://github.com/ethereum/EIPs/blob/master/EIPS/eip-55.md]]
+
 ### 地址检查项
