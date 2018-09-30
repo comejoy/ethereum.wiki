@@ -49,3 +49,8 @@ test('0xD1220A0cf47c7B9Be7A2E6BA89F429762e7b9aDb')
 * [[https://github.com/ethereum/EIPs/blob/master/EIPS/eip-55.md]]
 
 ### 地址检查项
+
+|检查币种|是否检查checksum|是否检查大小写混合|是否检查too short|是否检查too long|是否检查16进制|
+|--|--|--|--|--|--|
+|eth|否|否|是|是|是|
+|erc20|否|否|是|是|是|
